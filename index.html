@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoTrendHub - Honest Car Reviews & EV Insights</title>
+    <meta name="description" content="AutoTrendHub provides honest car reviews, hybrid & EV insights, and real-world ownership experiences by Sanjay Chaudhary.">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Skip to main content link for keyboard navigation -->
+    <!-- <a href="#main-content" class="skip-link">Skip to main content</a> -->
+    <!-- Header Section -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-wrapper">
+                <!-- Logo -->
+                <a href="index.html" class="logo" aria-label="AutoTrendHub Home">
+                    <img src="./assets/images/logo.jpg" alt="AutoTrendHub Logo - Honest Car Reviews and EV Insights" class="logo-image">
+                    <!-- <span class="logo-text">AutoTrendHub</span> -->
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop" role="navigation" aria-label="Main navigation">
+                    <ul class="nav">
+                        <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+                        <!-- <li><a href="videos.html" class="nav-link">Videos</a></li> -->
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Search Box -->
+                <div class="search-box" role="search">
+                    <label for="header-search" class="sr-only">Search AutoTrendHub</label>
+                    <i class="fas fa-search search-icon" aria-hidden="true"></i>
+                    <input type="text" id="header-search" class="search-input" placeholder="Search..." aria-label="Search for car reviews and articles">
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-links" role="navigation" aria-label="Social media links">
+                    <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="social-link youtube" aria-label="Visit our YouTube channel">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="social-link instagram" aria-label="Follow us on Instagram">
+                        <i class="fab fa-instagram" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="hamburger-menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-navigation">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav-overlay" aria-hidden="true"></div>
+
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav" id="mobile-navigation" role="navigation" aria-label="Mobile navigation" aria-hidden="true">
+            <button class="mobile-nav-close" aria-label="Close navigation menu">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+                <li><a href="videos.html" class="nav-link">Videos</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="mobile-social-links" role="navigation" aria-label="Social media links">
+                <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="social-link youtube" aria-label="Visit our YouTube channel">
+                    <i class="fab fa-youtube" aria-hidden="true"></i>
+                </a>
+                <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="social-link instagram" aria-label="Follow us on Instagram">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content" role="main">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Honest Car Reviews & EV Insights</h1>
+                        <p class="hero-description">Your trusted destination for authentic automotive advice, real-world ownership experiences, and expert comparisons.</p>
+                        <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+                            <i class="fab fa-youtube"></i> Subscribe to Our Channel
+                        </a>
+                    </div>
+                    <div class="hero-image">
+                        <img src="assets/images/hero/hero-car.png" alt="Featured Automotive Content" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending News Ticker -->
+        <section class="news-ticker-section" aria-label="Trending automotive news">
+            <div class="container">
+                <div class="news-ticker" role="marquee" aria-live="off">
+                    <span class="ticker-label">
+                        <i class="fas fa-bolt" aria-hidden="true"></i> Trending Now
+                    </span>
+                    <div class="ticker-content">
+                        <div class="ticker-items">
+                            <span class="ticker-item">New EV launches expected in 2025</span>
+                            <span class="ticker-separator" aria-hidden="true">•</span>
+                            <span class="ticker-item">Hybrid technology advances in Indian market</span>
+                            <span class="ticker-separator" aria-hidden="true">•</span>
+                            <span class="ticker-item">Latest safety ratings for popular SUVs</span>
+                            <span class="ticker-separator" aria-hidden="true">•</span>
+                            <span class="ticker-item">Fuel efficiency tips for city driving</span>
+                            <span class="ticker-separator" aria-hidden="true">•</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Reviews Section -->
+        <section class="featured-reviews-section section" aria-labelledby="featured-reviews-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" id="featured-reviews-heading">Featured Reviews</h2>
+                    <div class="category-filters" role="group" aria-label="Filter reviews by category">
+                        <button class="filter-btn active" data-category="all" aria-pressed="true">All</button>
+                        <button class="filter-btn" data-category="ev" aria-pressed="false">Electric</button>
+                        <button class="filter-btn" data-category="hybrid" aria-pressed="false">Hybrid</button>
+                        <button class="filter-btn" data-category="traditional" aria-pressed="false">Traditional</button>
+                    </div>
+                </div>
+                
+                <div class="reviews-grid grid grid-3">
+                    <!-- Review Card 1 -->
+                    <article class="card review-card" data-category="ev">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/Kia-EV9.jpg" alt="Electric Vehicle Review" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Electric</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Top Electric Vehicles for 2025</h3>
+                            <p class="card-text">Comprehensive review of the latest EV models hitting the Indian market with real-world range tests and charging infrastructure insights.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 5 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="reviews.html" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 2 -->
+                    <article class="card review-card" data-category="hybrid">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/Hybrid.jpg" alt="Hybrid Car Review" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Hybrid</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Best Hybrid SUVs in India</h3>
+                            <p class="card-text">Detailed comparison of hybrid SUVs with fuel efficiency data, performance metrics, and ownership cost analysis.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 7 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="reviews.html" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 3 -->
+                    <article class="card review-card" data-category="traditional">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/Sedans.jpeg" alt="Sedan Review" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Traditional</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Premium Sedans Under 20 Lakhs</h3>
+                            <p class="card-text">In-depth review of feature-packed sedans offering luxury, comfort, and performance without breaking the bank.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 6 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="reviews.html" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 4 -->
+                    <article class="card review-card" data-category="ev">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/ev-2.jpg" alt="EV Charging Infrastructure" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Electric</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">EV Charging Infrastructure Guide</h3>
+                            <p class="card-text">Complete guide to EV charging networks, home charging solutions, and tips for long-distance EV travel in India.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 8 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="reviews.html" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 5 -->
+                    <article class="card review-card" data-category="hybrid">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/hybrid-2.jpg" alt="Hybrid Technology Explained" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Hybrid</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Understanding Hybrid Technology</h3>
+                            <p class="card-text">Demystifying hybrid powertrains, battery technology, and regenerative braking systems in modern vehicles.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 6 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="reviews.html" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 6 -->
+                    <article class="card review-card" data-category="traditional">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/Sedan-2.jpg" alt="SUV Comparison" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Traditional</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Compact SUV Showdown 2025</h3>
+                            <p class="card-text">Head-to-head comparison of popular compact SUVs with safety ratings, features, and real-world driving impressions.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 9 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="reviews.html" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest News Section -->
+        <section class="latest-news-section section bg-light" aria-labelledby="latest-news-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" id="latest-news-heading">Latest Automotive News</h2>
+                    <a href="reviews.html" class="btn btn-primary" aria-label="View all automotive news articles">View All News</a>
+                </div>
+                
+                <div class="news-layout">
+                    <!-- Featured News Article -->
+                    <article class="news-featured card">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/news/news.png" alt="Featured Automotive News" class="card-image" loading="lazy">
+                            <!-- <span class="news-category badge-primary">Industry News</span> -->
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">India's EV Market Set to Triple by 2027</h3>
+                            <p class="card-text">The Indian electric vehicle market is experiencing unprecedented growth with government incentives, improved charging infrastructure, and increasing consumer awareness driving adoption rates to new heights.</p>
+                            <div class="news-meta">
+                                <span class="news-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="news-date">
+                                    <i class="far fa-calendar"></i> Nov 5, 2025
+                                </span>
+                                <span class="news-read-time">
+                                    <i class="far fa-clock"></i> 10 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="reviews.html" class="btn btn-secondary">Read Full Article</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Smaller News Articles Grid -->
+                    <div class="news-grid">
+                        <!-- News Item 1 -->
+                        <article class="news-item card">
+                            <div class="news-item-content">
+                                <div class="news-item-image">
+                                    <img src="assets/images/news/news-next.jpeg" alt="New Car Launch" loading="lazy">
+                                    <span class="news-category badge-secondary">Launch</span>
+                                </div>
+                                <div class="news-item-body">
+                                    <h4 class="news-item-title">New Hybrid SUV Launches Next Month</h4>
+                                    <p class="news-item-excerpt">Major automaker announces launch of advanced hybrid SUV with impressive fuel economy.</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">
+                                            <i class="far fa-calendar"></i> Nov 4, 2025
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- News Item 2 -->
+                        <article class="news-item card">
+                            <div class="news-item-content">
+                                <div class="news-item-image">
+                                    <img src="assets/images/reviews/ev-2.jpg" alt="Safety Ratings" loading="lazy">
+                                    <span class="news-category badge-secondary">Safety</span>
+                                </div>
+                                <div class="news-item-body">
+                                    <h4 class="news-item-title">Latest Safety Ratings Released</h4>
+                                    <p class="news-item-excerpt">New crash test results reveal top performers in compact SUV segment.</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">
+                                            <i class="far fa-calendar"></i> Nov 3, 2025
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- News Item 3 -->
+                        <article class="news-item card">
+                            <div class="news-item-content">
+                                <div class="news-item-image">
+                                    <img src="assets/images/reviews/hybrid-2.jpg" alt="EV Charging" loading="lazy">
+                                    <span class="news-category badge-secondary">EV</span>
+                                </div>
+                                <div class="news-item-body">
+                                    <h4 class="news-item-title">Fast Charging Network Expands</h4>
+                                    <p class="news-item-excerpt">Major expansion of EV charging infrastructure announced across highways.</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">
+                                            <i class="far fa-calendar"></i> Nov 2, 2025
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- News Item 4 -->
+                        <article class="news-item card">
+                            <div class="news-item-content">
+                                <div class="news-item-image">
+                                    <img src="assets/images/reviews/Hybrid.jpg" alt="Fuel Prices" loading="lazy">
+                                    <span class="news-category badge-secondary">Economy</span>
+                                </div>
+                                <div class="news-item-body">
+                                    <h4 class="news-item-title">Fuel Prices See Marginal Decrease</h4>
+                                    <p class="news-item-excerpt">Petrol and diesel prices drop slightly in major cities this week.</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">
+                                            <i class="far fa-calendar"></i> Nov 1, 2025
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- News Item 5 -->
+                        <article class="news-item card">
+                            <div class="news-item-content">
+                                <div class="news-item-image">
+                                    <img src="assets/images/reviews/Kia-EV9.jpg" alt="Auto Show" loading="lazy">
+                                    <span class="news-category badge-secondary">Events</span>
+                                </div>
+                                <div class="news-item-body">
+                                    <h4 class="news-item-title">Auto Expo 2026 Dates Announced</h4>
+                                    <p class="news-item-excerpt">India's biggest automotive show scheduled for early next year.</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">
+                                            <i class="far fa-calendar"></i> Oct 31, 2025
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- News Item 6 -->
+                        <article class="news-item card">
+                            <div class="news-item-content">
+                                <div class="news-item-image">
+                                    <img src="assets/images/reviews/Sedan-2.jpg" alt="Technology" loading="lazy">
+                                    <span class="news-category badge-secondary">Tech</span>
+                                </div>
+                                <div class="news-item-body">
+                                    <h4 class="news-item-title">Advanced Driver Assistance Systems</h4>
+                                    <p class="news-item-excerpt">New ADAS features becoming standard in mid-range vehicles.</p>
+                                    <div class="news-meta">
+                                        <span class="news-date">
+                                            <i class="far fa-calendar"></i> Oct 30, 2025
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer About -->
+                <div class="footer-section">
+                    <h3 class="footer-title">About AutoTrendHub</h3>
+                    <p class="footer-text">Your trusted destination for honest car reviews, hybrid & EV insights, and real-world ownership experiences. Founded by Sanjay Chaudhary, automobile blogger and EV enthusiast.</p>
+                    <div class="footer-social-links" role="navigation" aria-label="Footer social media links">
+                        <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="footer-social-link youtube" aria-label="Visit our YouTube channel">
+                            <i class="fab fa-youtube" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="footer-social-link instagram" aria-label="Follow us on Instagram">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Quick Links -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <nav aria-label="Footer navigation">
+                        <ul class="footer-links">
+                            <li><a href="index.html" class="footer-link">Home</a></li>
+                            <li><a href="about.html" class="footer-link">About Us</a></li>
+                            <li><a href="reviews.html" class="footer-link">Reviews</a></li>
+                            <li><a href="videos.html" class="footer-link">Videos</a></li>
+                            <li><a href="contact.html" class="footer-link">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Footer Connect -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Connect With Us</h3>
+                    <nav aria-label="Social media connections">
+                        <ul class="footer-links">
+                            <li>
+                                <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="footer-link">
+                                    <i class="fab fa-youtube" aria-hidden="true"></i> YouTube: @SanjayChaudhary286
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="footer-link">
+                                    <i class="fab fa-instagram" aria-hidden="true"></i> Instagram: @sanjay.chaudhary286
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2025 AutoTrendHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="assets/js/performance.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/navigation.js" defer></script>
+</body>
+</html>

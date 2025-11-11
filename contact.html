@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - AutoTrendHub</title>
+    <meta name="description" content="Get in touch with AutoTrendHub for inquiries, feedback, or automotive discussions.">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Skip to main content link for keyboard navigation -->
+    <!-- <a href="#main-content" class="skip-link">Skip to main content</a> -->
+
+    <!-- Header Section -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-wrapper">
+                <!-- Logo -->
+                <a href="index.html" class="logo" aria-label="AutoTrendHub Home">
+                    <img src="./assets/images/logo.jpg" alt="AutoTrendHub Logo - Honest Car Reviews and EV Insights" class="logo-image">
+                    <!-- <span class="logo-text">AutoTrendHub</span> -->
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop" role="navigation" aria-label="Main navigation">
+                    <ul class="nav">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+                        <!-- <li><a href="videos.html" class="nav-link">Videos</a></li> -->
+                        <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Search Box -->
+                <div class="search-box" role="search">
+                    <label for="header-search" class="sr-only">Search AutoTrendHub</label>
+                    <i class="fas fa-search search-icon" aria-hidden="true"></i>
+                    <input type="text" id="header-search" class="search-input" placeholder="Search..." aria-label="Search for car reviews and articles">
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-links" role="navigation" aria-label="Social media links">
+                    <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="social-link youtube" aria-label="Visit our YouTube channel">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="social-link instagram" aria-label="Follow us on Instagram">
+                        <i class="fab fa-instagram" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="hamburger-menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-navigation">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav-overlay" aria-hidden="true"></div>
+
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav" id="mobile-navigation" role="navigation" aria-label="Mobile navigation" aria-hidden="true">
+            <button class="mobile-nav-close" aria-label="Close navigation menu">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+                <li><a href="videos.html" class="nav-link">Videos</a></li>
+                <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
+            </ul>
+            <div class="mobile-social-links" role="navigation" aria-label="Social media links">
+                <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="social-link youtube" aria-label="Visit our YouTube channel">
+                    <i class="fab fa-youtube" aria-hidden="true"></i>
+                </a>
+                <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="social-link instagram" aria-label="Follow us on Instagram">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content" role="main">
+        <!-- Contact Page Header -->
+        <section class="contact-page-header">
+            <div class="container">
+                <div class="page-header-content">
+                    <h1 class="page-title">Get In Touch</h1>
+                    <p class="page-description">Have questions about automotive reviews or want to share your experience? We'd love to hear from you!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-form-section section" aria-labelledby="contact-form-heading">
+            <div class="container">
+                <div class="contact-layout">
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper">
+                        <h2 class="section-title" id="contact-form-heading">Send Us a Message</h2>
+                        <form id="contactForm" class="contact-form" novalidate aria-labelledby="contact-form-heading">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Your Name <span class="required" aria-label="required">*</span></label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    class="form-input" 
+                                    placeholder="Enter your full name"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="name-error"
+                                >
+                                <span id="name-error" class="error-message" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address <span class="required" aria-label="required">*</span></label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    class="form-input" 
+                                    placeholder="your.email@example.com"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="email-error"
+                                >
+                                <span id="email-error" class="error-message" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input 
+                                    type="text" 
+                                    id="subject" 
+                                    name="subject" 
+                                    class="form-input" 
+                                    placeholder="What is this about?"
+                                    aria-describedby="subject-hint"
+                                >
+                                <span id="subject-hint" class="sr-only">Optional field for message subject</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message <span class="required" aria-label="required">*</span></label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    class="form-input form-textarea" 
+                                    placeholder="Tell us what's on your mind..."
+                                    rows="6"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="message-error"
+                                ></textarea>
+                                <span id="message-error" class="error-message" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg" aria-label="Send your message to AutoTrendHub">
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                                Send Message
+                            </button>
+                        </form>
+
+                        <!-- Form Messages -->
+                        <div id="formMessages" class="form-messages" role="status" aria-live="polite" aria-atomic="true"></div>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="contact-info-wrapper">
+                        <h2 class="section-title">Connect With Us</h2>
+                        
+                        <div class="contact-info-card">
+                            <article class="contact-info-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <i class="fab fa-youtube"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3 class="contact-title">YouTube Channel</h3>
+                                    <p class="contact-text">Watch our latest car reviews and automotive content</p>
+                                    <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Visit our YouTube channel @SanjayChaudhary286">
+                                        @SanjayChaudhary286
+                                        <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                                    </a>
+                                </div>
+                            </article>
+
+                            <article class="contact-info-item">
+                                <div class="contact-icon instagram-icon" aria-hidden="true">
+                                    <i class="fab fa-instagram"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3 class="contact-title">Instagram</h3>
+                                    <p class="contact-text">Follow us for daily automotive updates and behind-the-scenes</p>
+                                    <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Follow us on Instagram @sanjay.chaudhary286">
+                                        @sanjay.chaudhary286
+                                        <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                                    </a>
+                                </div>
+                            </article>
+
+                            <article class="contact-info-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3 class="contact-title">Response Time</h3>
+                                    <p class="contact-text">We typically respond within 24-48 hours during business days</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer About -->
+                <div class="footer-section">
+                    <h3 class="footer-title">About AutoTrendHub</h3>
+                    <p class="footer-text">Your trusted destination for honest car reviews, hybrid & EV insights, and real-world ownership experiences. Founded by Sanjay Chaudhary, automobile blogger and EV enthusiast.</p>
+                    <div class="footer-social-links" role="navigation" aria-label="Footer social media links">
+                        <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="footer-social-link youtube" aria-label="Visit our YouTube channel">
+                            <i class="fab fa-youtube" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="footer-social-link instagram" aria-label="Follow us on Instagram">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Quick Links -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <nav aria-label="Footer navigation">
+                        <ul class="footer-links">
+                            <li><a href="index.html" class="footer-link">Home</a></li>
+                            <li><a href="about.html" class="footer-link">About Us</a></li>
+                            <li><a href="reviews.html" class="footer-link">Reviews</a></li>
+                            <li><a href="videos.html" class="footer-link">Videos</a></li>
+                            <li><a href="contact.html" class="footer-link">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Footer Connect -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Connect With Us</h3>
+                    <nav aria-label="Social media connections">
+                        <ul class="footer-links">
+                            <li>
+                                <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="footer-link">
+                                    <i class="fab fa-youtube" aria-hidden="true"></i> YouTube: @SanjayChaudhary286
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="footer-link">
+                                    <i class="fab fa-instagram" aria-hidden="true"></i> Instagram: @sanjay.chaudhary286
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2025 AutoTrendHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="assets/js/performance.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/navigation.js" defer></script>
+    <script src="assets/js/contact.js" defer></script>
+</body>
+</html>

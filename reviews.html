@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Reviews - AutoTrendHub</title>
+    <meta name="description" content="Browse honest car reviews, EV insights, and automotive content by AutoTrendHub.">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Skip to main content link for keyboard navigation -->
+    <!-- <a href="#main-content" class="skip-link">Skip to main content</a> -->
+
+    <!-- Header Section -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-wrapper">
+                <!-- Logo -->
+                <a href="index.html" class="logo" aria-label="AutoTrendHub Home">
+                    <img src="./assets/images/logo.jpg" alt="AutoTrendHub Logo - Honest Car Reviews and EV Insights" class="logo-image">
+                    <!-- <span class="logo-text">AutoTrendHub</span> -->
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop" role="navigation" aria-label="Main navigation">
+                    <ul class="nav">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="reviews.html" class="nav-link" aria-current="page">Reviews</a></li>
+                        <!-- <li><a href="videos.html" class="nav-link">Videos</a></li> -->
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Search Box -->
+                <div class="search-box" role="search">
+                    <label for="header-search" class="sr-only">Search AutoTrendHub</label>
+                    <i class="fas fa-search search-icon" aria-hidden="true"></i>
+                    <input type="text" id="header-search" class="search-input" placeholder="Search..." aria-label="Search for car reviews and articles">
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-links" role="navigation" aria-label="Social media links">
+                    <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="social-link youtube" aria-label="Visit our YouTube channel">
+                        <i class="fab fa-youtube" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="social-link instagram" aria-label="Follow us on Instagram">
+                        <i class="fab fa-instagram" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="hamburger-menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-navigation">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav-overlay" aria-hidden="true"></div>
+
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav" id="mobile-navigation" role="navigation" aria-label="Mobile navigation" aria-hidden="true">
+            <button class="mobile-nav-close" aria-label="Close navigation menu">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="reviews.html" class="nav-link" aria-current="page">Reviews</a></li>
+                <!-- <li><a href="videos.html" class="nav-link">Videos</a></li> -->
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="mobile-social-links" role="navigation" aria-label="Social media links">
+                <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="social-link youtube" aria-label="Visit our YouTube channel">
+                    <i class="fab fa-youtube" aria-hidden="true"></i>
+                </a>
+                <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="social-link instagram" aria-label="Follow us on Instagram">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content" role="main">
+        <!-- Reviews Page Header -->
+        <section class="reviews-page-header section-sm">
+            <div class="container">
+                <div class="page-header-content">
+                    <h1 class="page-title">Car Reviews & Automotive Content</h1>
+                    <p class="page-description">Browse our comprehensive collection of honest car reviews, EV insights, and real-world ownership experiences.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Filter and Search Section -->
+        <section class="reviews-filter-section" aria-label="Filter and search reviews">
+            <div class="container">
+                <div class="reviews-filter-wrapper">
+                    <!-- Category Filters -->
+                    <div class="category-filters" role="group" aria-label="Filter reviews by category">
+                        <button class="filter-btn active" data-category="all" aria-pressed="true">All Reviews</button>
+                        <button class="filter-btn" data-category="ev" aria-pressed="false">Electric</button>
+                        <button class="filter-btn" data-category="hybrid" aria-pressed="false">Hybrid</button>
+                        <button class="filter-btn" data-category="traditional" aria-pressed="false">Traditional</button>
+                    </div>
+
+                    <!-- Reviews Search -->
+                    <div class="reviews-search" role="search">
+                        <label for="reviewsSearch" class="sr-only">Search reviews</label>
+                        <i class="fas fa-search search-icon" aria-hidden="true"></i>
+                        <input type="text" class="reviews-search-input" id="reviewsSearch" placeholder="Search reviews..." aria-label="Search for specific car reviews">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Grid Section -->
+        <section class="reviews-grid-section section" aria-labelledby="reviews-grid-heading">
+            <div class="container">
+                <h2 id="reviews-grid-heading" class="sr-only">Car Reviews Grid</h2>
+                <div class="reviews-grid grid grid-3" id="reviewsGrid" role="list">
+                    <!-- Review Card 1 -->
+                    <article class="card review-card" data-category="ev">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/ev-2.jpg" alt="Electric Vehicle Review" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Electric</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Top Electric Vehicles for 2025</h3>
+                            <p class="card-text">Comprehensive review of the latest EV models hitting the Indian market with real-world range tests and charging infrastructure insights.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 5 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 2 -->
+                    <article class="card review-card" data-category="hybrid">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/hybrid-2.jpg" alt="Hybrid Car Review" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Hybrid</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Best Hybrid SUVs in India</h3>
+                            <p class="card-text">Detailed comparison of hybrid SUVs with fuel efficiency data, performance metrics, and ownership cost analysis.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 7 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 3 -->
+                    <article class="card review-card" data-category="traditional">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/Sedan-2.jpg" alt="Sedan Review" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Traditional</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Premium Sedans Under 20 Lakhs</h3>
+                            <p class="card-text">In-depth review of feature-packed sedans offering luxury, comfort, and performance without breaking the bank.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 6 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 4 -->
+                    <article class="card review-card" data-category="ev">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/Kia-EV9.jpg" alt="EV Charging Infrastructure" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Electric</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">EV Charging Infrastructure Guide</h3>
+                            <p class="card-text">Complete guide to EV charging networks, home charging solutions, and tips for long-distance EV travel in India.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 8 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 5 -->
+                    <article class="card review-card" data-category="hybrid">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/Hybrid.jpg" alt="Hybrid Technology Explained" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Hybrid</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Understanding Hybrid Technology</h3>
+                            <p class="card-text">Demystifying hybrid powertrains, battery technology, and regenerative braking systems in modern vehicles.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 6 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 6 -->
+                    <article class="card review-card" data-category="traditional">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/Sedans.jpeg" alt="SUV Comparison" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Traditional</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Compact SUV Showdown 2025</h3>
+                            <p class="card-text">Head-to-head comparison of popular compact SUVs with safety ratings, features, and real-world driving impressions.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 9 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 7 -->
+                    <article class="card review-card" data-category="ev">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/ev-2.jpg" alt="Tesla Model Review" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Electric</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Tesla Model 3: Long-Term Review</h3>
+                            <p class="card-text">Six months with the Tesla Model 3 - real-world ownership experience, charging costs, and maintenance insights.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 12 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 8 -->
+                    <article class="card review-card" data-category="hybrid">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/Hybrid.jpg" alt="Toyota Camry Hybrid" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Hybrid</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Toyota Camry Hybrid: Executive Sedan</h3>
+                            <p class="card-text">Exploring the refined hybrid sedan that combines luxury, efficiency, and reliability in one package.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 8 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 9 -->
+                    <article class="card review-card" data-category="traditional">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/Sedan-2.jpg" alt="Mahindra XUV700" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Traditional</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Mahindra XUV700: Feature-Packed SUV</h3>
+                            <p class="card-text">Comprehensive review of India's tech-loaded SUV with ADAS features, performance analysis, and value proposition.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 10 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 10 -->
+                    <article class="card review-card" data-category="ev">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/hybrid-2.jpg" alt="Tata Nexon EV" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Electric</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Tata Nexon EV Max: Extended Range</h3>
+                            <p class="card-text">Testing the extended range variant with improved battery capacity, real-world range tests, and charging experience.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 7 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 11 -->
+                    <article class="card review-card" data-category="traditional">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/Sedans.jpeg" alt="Honda City" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Traditional</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Honda City: Timeless Sedan Choice</h3>
+                            <p class="card-text">Why the Honda City continues to be a top choice for sedan buyers with its refined engine and spacious cabin.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 6 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Review Card 12 -->
+                    <article class="card review-card" data-category="hybrid">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/reviews/hybrid-2.jpg" alt="Maruti Grand Vitara Hybrid" class="card-image" loading="lazy">
+                            <span class="review-category badge-secondary">Hybrid</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Maruti Grand Vitara Strong Hybrid</h3>
+                            <p class="card-text">Exploring Maruti's first strong hybrid SUV with impressive fuel economy and smooth hybrid powertrain performance.</p>
+                            <div class="review-meta">
+                                <span class="review-author">
+                                    <i class="fas fa-user"></i> Sanjay Chaudhary
+                                </span>
+                                <span class="review-date">
+                                    <i class="far fa-clock"></i> 9 min read
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-outline btn-sm">Read More</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- No Results Message -->
+                <div class="no-results" id="noResults" style="display: none;" role="status" aria-live="polite">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <h3>No reviews found</h3>
+                    <p>Try adjusting your search or filter to find what you're looking for.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer About -->
+                <div class="footer-section">
+                    <h3 class="footer-title">About AutoTrendHub</h3>
+                    <p class="footer-text">Your trusted destination for honest car reviews, hybrid & EV insights, and real-world ownership experiences. Founded by Sanjay Chaudhary, automobile blogger and EV enthusiast.</p>
+                    <div class="footer-social-links" role="navigation" aria-label="Footer social media links">
+                        <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="footer-social-link youtube" aria-label="Visit our YouTube channel">
+                            <i class="fab fa-youtube" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="footer-social-link instagram" aria-label="Follow us on Instagram">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Quick Links -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <nav aria-label="Footer navigation">
+                        <ul class="footer-links">
+                            <li><a href="index.html" class="footer-link">Home</a></li>
+                            <li><a href="about.html" class="footer-link">About Us</a></li>
+                            <li><a href="reviews.html" class="footer-link">Reviews</a></li>
+                            <li><a href="videos.html" class="footer-link">Videos</a></li>
+                            <li><a href="contact.html" class="footer-link">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Footer Connect -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Connect With Us</h3>
+                    <nav aria-label="Social media connections">
+                        <ul class="footer-links">
+                            <li>
+                                <a href="https://www.youtube.com/@SanjayChaudhary286/featured" target="_blank" rel="noopener noreferrer" class="footer-link">
+                                    <i class="fab fa-youtube" aria-hidden="true"></i> YouTube: @SanjayChaudhary286
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://instagram.com/sanjay.chaudhary286" target="_blank" rel="noopener noreferrer" class="footer-link">
+                                    <i class="fab fa-instagram" aria-hidden="true"></i> Instagram: @sanjay.chaudhary286
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2025 AutoTrendHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="assets/js/performance.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/navigation.js" defer></script>
+</body>
+</html>

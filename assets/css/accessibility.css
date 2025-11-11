@@ -1,0 +1,168 @@
+/* Accessibility Styles */
+
+/* Skip to main content link */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #1e3a8a;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    z-index: 10000;
+    border-radius: 0 0 4px 0;
+    font-weight: 600;
+}
+
+.skip-link:focus {
+    top: 0;
+    outline: 3px solid #f97316;
+    outline-offset: 2px;
+}
+
+/* Screen reader only text */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+/* Focus visible styles for keyboard navigation */
+*:focus-visible {
+    outline: 3px solid #f97316;
+    outline-offset: 2px;
+}
+
+/* Remove default focus outline for mouse users */
+*:focus:not(:focus-visible) {
+    outline: none;
+}
+
+/* Enhanced focus styles for interactive elements */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #f97316;
+    outline-offset: 2px;
+}
+
+/* Form error messages */
+.error-message {
+    display: block;
+    color: #dc2626;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    min-height: 1.25rem;
+}
+
+.form-input.error {
+    border-color: #dc2626;
+    background-color: #fef2f2;
+}
+
+.form-input.error:focus {
+    outline-color: #dc2626;
+    border-color: #dc2626;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .skip-link,
+    a:focus-visible,
+    button:focus-visible {
+        outline-width: 4px;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Ensure sufficient color contrast for links */
+a {
+    text-decoration-skip-ink: auto;
+}
+
+/* Improve button accessibility */
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Ensure form labels are properly associated */
+label {
+    cursor: pointer;
+}
+
+/* Required field indicator */
+.required {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+/* Focus trap for modals and mobile navigation */
+.mobile-nav[aria-hidden="false"] {
+    display: block;
+}
+
+.mobile-nav[aria-hidden="true"] {
+    display: none;
+}
+
+/* Keyboard navigation indicators */
+.filter-btn:focus-visible,
+.nav-link:focus-visible {
+    background-color: rgba(249, 115, 22, 0.1);
+}
+
+/* Ensure icons don't interfere with screen readers */
+[aria-hidden="true"] {
+    speak: none;
+}
+
+/* Live region announcements */
+[role="status"],
+[role="alert"],
+[aria-live] {
+    position: relative;
+}
+
+/* Improve table accessibility if tables are added later */
+table {
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+}
+
+/* Ensure sufficient touch target size for mobile */
+@media (max-width: 768px) {
+    button,
+    a,
+    input[type="button"],
+    input[type="submit"] {
+        min-height: 44px;
+        min-width: 44px;
+    }
+}
